@@ -1,0 +1,44 @@
+# 시몬골프피팅 (Simon Golf Fitting) — 루트 허브 / https://leesimon9923-lab.github.io/
+# 이 파일은 루트 도메인 소유 확인(네이버 서치어드바이저·구글 서치콘솔)과 크롤러 안내용입니다.
+
+User-agent: *
+Allow: /
+
+# 검색엔진
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Daumoa
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# AI 검색·에이전트
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://leesimon9923-lab.github.io/simon-golf-fitting/sitemap.xml
+# 매장 사이트: https://leesimon9923-lab.github.io/simon-golf-fitting/
+# AI용 문서: https://leesimon9923-lab.github.io/simon-golf-fitting/llms.txt
